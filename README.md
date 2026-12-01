@@ -1,17 +1,19 @@
-# slot_machine_kuznetsova
+# Лабораторная работа №9. Слот-машина на Flutter
 
-A new Flutter project.
+**Автор:** Кузнецова Ангелина, группа [ИСП-242], дата сдачи: [01.12.2026]
 
-## Getting Started
+## Что изучили
+1. Разницу между StatelessWidget и StatefulWidget.
+2. Управление состоянием приложения через `setState()`.
+3. Работу с асинхронностью (`async/await`, `Future.delayed`) для создания анимации.
+4. Подключение и отображение локальных изображений (assets).
+5. Обработку нажатий кнопок и блокировку интерфейса во время выполнения процесса.
 
-This project is a starting point for a Flutter application.
+## Скриншот финального приложения
+![Скриншот](img/step3_Kuznetsova.png)
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Инструкция по запуску
+1. Клонировать репозиторий: `git clone https://github.com/Angelina-gela/Flutter_Lab9`
+2. Перейти в папку проекта: `cd slot_machine_kuznetsova`
+3. Выполнить: `flutter pub get`
+4. Запустить: `flutter run -d chrome`
